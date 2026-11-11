@@ -1,6 +1,49 @@
+# Environment variables and local secrets
 .env
+.env.*
+!.env.example
+
+# Virtual environments
 .venv/
 venv/
+env/
+ENV/
+
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.hypothesis/
+
+# Coverage and test output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Python builds and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# ADK local state
 **/.adk/
+
+# Editors, operating systems, and logs
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Prevent accidental JavaScript dependency trees in this Python-only project
+node_modules/
+.next/
