@@ -447,3 +447,9 @@ keys, session databases, virtual environments, or patched `site-packages`.
 
 When documentation and installed behavior disagree, preserve tests, verify the
 current public implementation, and document the compatibility decision here.
+
+## Licence
+
+Released under the [MIT License](LICENSE). The Gemini Enterprise catalog in
+`a2ui_agent/catalogs/` is copied from the
+[A2UI project](https://github.com/a2ui-project/a2ui) and keeps its own licence.
