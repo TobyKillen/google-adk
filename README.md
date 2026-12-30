@@ -448,6 +448,11 @@ keys, session databases, virtual environments, or patched `site-packages`.
 When documentation and installed behavior disagree, preserve tests, verify the
 current public implementation, and document the compatibility decision here.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md)
+and the [security policy](SECURITY.md).
+
 ## Licence
 
 Released under the [MIT License](LICENSE). The Gemini Enterprise catalog in
